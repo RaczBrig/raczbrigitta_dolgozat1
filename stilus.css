@@ -1,97 +1,128 @@
-*{
-    box-sizing: border-box;
+* {
+  box-sizing: border-box;
 }
 
-body{
-   text-align: center;
-   width: 80%;
-   max-width: 100%;
-   margin: auto;
+body {
+  text-align: center;
+  width: 80%;
+  max-width: 100%;
+  margin: auto;
 }
 
-main{
-   display: grid;
-   grid-template-columns: 1fr 1fr 1fr;
-   grid-template-areas: 
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-areas:
     "h h h"
     "n n n"
     "ar ar as"
     "f f f";
 }
 
-header{
-    grid-area: h;
-    color: rgb(0, 105, 82);
-    font-size: larger;
-    text-align: left;
-    font-family: Arial, Helvetica, sans-serif;
+header {
+  grid-area: h;
+  color: rgb(0, 105, 82);
+  font-size: larger;
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-nav{
+nav {
+  grid-area: n;
+  background-color: rgb(0, 105, 82);
+  text-align: left;
+  padding: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+}
+
+article {
+  grid-area: ar;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+article h2 {
+  color: rgb(0, 105, 82);
+  background-color: rgb(209, 200, 200);
+  border: 1px solid gray;
+  font-size: medium;
+  text-align: left;
+  padding: 10px;
+}
+
+.karl {
+  height: auto;
+  display: block;
+  border: 2px solid gray;
+}
+
+.karl img {
+  width: 100%;
+  border: 2px solid gray;
+}
+
+.karl p {
+  text-align: left;
+}
+
+.henry {
+  margin-left: 10px;
+  margin-right: 10px;
+  border: 2px solid gray;
+}
+
+.henry img {
+  width: 100%;
+  border: 2px solid gray;
+}
+
+.henry p {
+  text-align: left;
+}
+
+aside {
+  margin-top: 5px;
+  grid-area: as;
+}
+
+aside img {
+  margin: auto;
+  width: 100%;
+  border: 2px solid gray;
+}
+
+footer {
+  grid-area: f;
+  color: rgb(0, 105, 82);
+}
+
+@media screen and (max-width: 600px) {
+  main{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "h"
+      "n"
+      "ar"
+      "as"
+      "f";
+  }
+  
+
+  nav {
     grid-area: n;
-    background-color: rgb(0, 105, 82);
-    text-align: left;
-    padding: 15px;
-}
-
-nav a{
-   text-decoration: none;
-   color: white;
-}
+    grid-template-columns: 1fr;
+    gap: 10px;
+    display: grid;
+  }
 
 article{
-    grid-area: ar;
+    grid-template-columns: 1fr;
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    border: 2px solid gray;
 }
 
-article h2{
-    color:rgb(0, 105, 82);
-    background-color: rgb(209, 200, 200);
-    border: 1px solid gray;
-    font-size: medium;
-    text-align: left;
-    padding:10px;
-    
-}
-
-
-.karl{
-    height: auto;
-    display: block;
-}
-
-.karl img{
-    width: 100%;
-    border: 2px solid gray;
-}
-
-.karl p{ 
-    text-align: justify;
-}
-
-.henry{
-    
-}
-
-.henry img{
-    width: 100%;
-    border: 2px solid gray;
-}
-
-aside{
-    margin-top: 5px;
-    grid-area: as;
-}
-
-aside img{
-    margin: auto;
-    width: 100%;
-    border: 2px solid gray;
-}
-
-footer{
-    grid-area: f;
-    color: rgb(0, 105, 82);
 }
