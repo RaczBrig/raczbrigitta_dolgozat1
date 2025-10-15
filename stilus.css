@@ -1,0 +1,57 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+   text-align: center;
+   width: 80px;
+   max-width: 900px;
+   margin: auto;
+}
+
+main{
+   display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: 
+    "h h h"
+    "n n n"
+    "ar ar as"
+    "f f f";
+}
+
+header{
+    grid-area: h;
+    color: rgb(0, 105, 82);
+    font-size: larger;
+}
+
+nav{
+    grid-area: n;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    background-color: rgb(0, 105, 82);
+
+}
+
+article{
+    grid-area: ar;
+}
+
+article h2{
+    color:rgb(0, 105, 82);
+    background-color: rgb(240, 229, 229);
+    border: 1px;
+    border-color: rgb(112, 115, 117);
+}
+
+aside{
+    grid-area: as;
+}
+
+footer{
+    grid-area: f;
+    color: rgb(0, 105, 82);
+}
